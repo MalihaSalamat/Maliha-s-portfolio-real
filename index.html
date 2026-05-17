@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <head>
+<title>Maliha's portfolio</title>
+
+<link rel="icon" type="image/png" href="./">
+
+</head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Maliha Salamat — Software Engineering Student, Web & App Developer"/>
+<title>Maliha Salamat | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+ <link rel="icon" type="icon" href="./ChatGPT Image May 17, 2026, 08_09_09 PM.png" >
+</head>
+<body>
+
+<!-- ===================== LOADER ===================== -->
+<div id="loader">
+  <div class="ld-name">Maliha's <span>Portfolio</span></div>
+  <div class="ld-track"><div class="ld-fill" id="ld-fill"></div></div>
+</div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header id="site-header">
+  <div id="progress"></div>
+  <nav>
+    <div class="nav-logo">Maliha's <span>Portfolio</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===================== MOBILE NAV ===================== -->
+<nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-name"><span class="blue">Maliha</span><br>Salamat</h1>
+        <p class="hero-role">Software Engineering Student &nbsp;·&nbsp; Web &amp; App Developer</p>
+        <p class="hero-bio">A passionate 17-year-old software engineering student at the University of Agriculture Faisalabad, building clean digital experiences through code.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-blue">
+            View Projects
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="hero-stat-num">3<span>+</span></div><div class="hero-stat-label">Projects</div></div>
+          <div><div class="hero-stat-num">2</div><div class="hero-stat-label">Certificates</div></div>
+          <div><div class="hero-stat-num">5<span>+</span></div><div class="hero-stat-label">Skills</div></div>
+        </div>
+      </div>
+
+      <!-- Right: Avatar -->
+      <div class="hero-avatar-wrap">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">
+          <!--
+          ╔══════════════════════════════════════════╗
+          ║        APNI PIC LAGANE KA TARIKA         ║
+          ║                                          ║
+          ║  1. Apni photo ko is folder mein rakho   ║
+          ║     jahan index.html hai                 ║
+          ║                                          ║
+          ║  2. Neeche src="your-photo.jpg" ki       ║
+          ║     jagah apni file ka naam likho        ║
+          ║                                          ║
+          ║  Misal:  src="maliha.jpg"                ║
+          ║      ya  src="maliha.png"                ║
+          ╚══════════════════════════════════════════╝
+          -->
+          <img
+            id="profile-pic"
+            src="./maliha.jpg"
+            alt="Maliha Salamat"
+            style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"
+            onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+          />
+          <div id="avatar-fallback" style="display:none; width:100%; height:100%; align-items:center; justify-content:center; flex-direction:column; gap:8px; background:#141c2e; color:#475569;">
+            <svg width="52" height="52" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span style="font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase; font-family:sans-serif;">your-photo.jpg</span>
+          </div>
+        </div>
+        <div class="avatar-badge"><span class="dot-green"></span>Available</div>
+      </div>
+
+    </div>
+  </div>
+  <div class="scroll-cue" id="scroll-cue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section alt">
+  <div class="container">
+    <div class="sec-top reveal">
+      <div class="sec-tag">About Me</div>
+      <h2 class="sec-title">Who I Am</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-paragraphs reveal reveal-delay-1">
+        <p>Hi! I'm <strong>Maliha Salamat</strong>, a <em>17-year-old software engineering student</em> at the <strong>University of Agriculture Faisalabad (UAF)</strong>, Pakistan.</p>
+        <p>From an early age I discovered a deep passion for technology and problem-solving. That curiosity led me to pursue software engineering — a field where creativity meets logic and ideas become reality through code.</p>
+        <p>My primary interests lie in <strong>Web Development</strong> and <strong>Application Development</strong>. I enjoy crafting responsive, user-friendly interfaces and building applications that are functional and visually compelling.</p>
+        <p>I believe great software is not just about making things work — it's about making them work <em>beautifully</em>. I'm always learning, always building, always growing.</p>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="info-card">
+          <div class="info-card-title">Quick Info</div>
+          <div class="info-row"><span class="ir-key">Name</span><span class="ir-val">Maliha Salamat</span></div>
+          <div class="info-row"><span class="ir-key">Age</span><span class="ir-val">17 Years</span></div>
+          <div class="info-row"><span class="ir-key">DOB</span><span class="ir-val">10 Aug 2008</span></div>
+          <div class="info-row"><span class="ir-key">University</span><span class="ir-val">UAF Faisalabad</span></div>
+          <div class="info-row"><span class="ir-key">Degree</span><span class="ir-val">BS Software Eng.</span></div>
+          <div class="info-row"><span class="ir-key">Location</span><span class="ir-val">Faisalabad, PK</span></div>
+          <div class="info-row"><span class="ir-key">Focus</span><span class="ir-val">Web &amp; App Dev</span></div>
+          <div class="info-row"><span class="ir-key">Status</span><span class="ir-val open">Open to Work</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="sec-top reveal">
+      <div class="sec-tag">Expertise</div>
+      <h2 class="sec-title">Skills &amp; Technologies</h2>
+      <p class="sec-desc">A growing toolkit built through hands-on projects and dedicated study.</p>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-card-title">
+          <div class="sk-icon">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          Core Languages
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">HTML5</span><span class="skill-pct">90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">CSS3</span><span class="skill-pct">85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">JavaScript</span><span class="skill-pct">75%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="75"></div></div>
+          </div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill">React</span><span class="pill">Tailwind</span><span class="pill">Bootstrap</span><span class="pill">Git</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-card-title">
+          <div class="sk-icon">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          Development Areas
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">Web Development</span><span class="skill-pct">82%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">App Development</span><span class="skill-pct">68%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="68"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-row"><span class="skill-name">UI / UX Design</span><span class="skill-pct">70%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-w="70"></div></div>
+          </div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill">Python</span><span class="pill">Java</span><span class="pill">SQL</span><span class="pill">REST APIs</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section alt">
+  <div class="container">
+    <div class="sec-top reveal">
+      <div class="sec-tag">Work</div>
+      <h2 class="sec-title">Featured Projects</h2>
+      <p class="sec-desc">Projects that demonstrate my skills in web and application development.</p>
+    </div>
+    <ul class="projects-grid">
+
+      <!-- Project 1: Portfolio -->
+      <li class="project-card reveal reveal-delay-1">
+        <article>
+          <div class="proj-thumb">
+            <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="180" fill="#0f1525"/><rect width="320" height="30" fill="#141c2e"/><circle cx="16" cy="15" r="4" fill="#ff5f57" opacity=".8"/><circle cx="29" cy="15" r="4" fill="#febc2e" opacity=".8"/><circle cx="42" cy="15" r="4" fill="#28c840" opacity=".8"/><rect x="68" y="9" width="184" height="12" rx="6" fill="#0b0f1a"/><rect x="8" y="40" width="304" height="16" rx="3" fill="#4f8ef7" opacity=".14"/><rect x="8" y="40" width="130" height="16" rx="3" fill="#4f8ef7" opacity=".2"/><rect x="8" y="64" width="88" height="88" rx="5" fill="#1a2338"/><rect x="106" y="64" width="206" height="13" rx="3" fill="#1a2338"/><rect x="106" y="84" width="160" height="9" rx="3" fill="#1a2338"/><rect x="106" y="100" width="118" height="9" rx="3" fill="#1a2338"/><rect x="106" y="134" width="65" height="16" rx="4" fill="#4f8ef7" opacity=".45"/></svg>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-num">01</span><span class="badge badge-live">Live</span></div>
+            <h3 class="proj-name">Professional Portfolio</h3>
+            <p class="proj-desc">A fully responsive portfolio website to showcase skills, projects and achievements — built with semantic HTML and modern CSS.</p>
+            <ul class="proj-tech"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <div class="proj-actions">
+              <!--
+                APNA LINK YAHAN LAGAO:
+                href="https://yoursite.com"  →  apni website ka link
+                Abhi "#" hai matlab link nahi laga
+              -->
+              <a href="#" class="btn btn-blue btn-sm" target="_blank">Live Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <!-- Project 2: Calculator -->
+      <li class="project-card reveal reveal-delay-2">
+        <article>
+          <div class="proj-thumb">
+            <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="180" fill="#0f1525"/><rect x="96" y="10" width="128" height="160" rx="10" fill="#141c2e"/><rect x="104" y="18" width="112" height="36" rx="4" fill="#0b0f1a"/><text x="207" y="49" font-family="monospace" font-size="18" fill="#4f8ef7" text-anchor="end" font-weight="bold">128</text><rect x="104" y="62" width="23" height="19" rx="3" fill="#38bdf8" opacity=".45"/><rect x="133" y="62" width="23" height="19" rx="3" fill="#38bdf8" opacity=".45"/><rect x="162" y="62" width="23" height="19" rx="3" fill="#4f8ef7" opacity=".55"/><rect x="191" y="62" width="23" height="19" rx="3" fill="#4f8ef7" opacity=".35"/><rect x="104" y="88" width="23" height="19" rx="3" fill="#1a2338"/><rect x="133" y="88" width="23" height="19" rx="3" fill="#1a2338"/><rect x="162" y="88" width="23" height="19" rx="3" fill="#4f8ef7" opacity=".35"/><rect x="191" y="88" width="23" height="19" rx="3" fill="#4f8ef7" opacity=".25"/><rect x="104" y="114" width="52" height="19" rx="3" fill="#1a2338"/><rect x="162" y="114" width="23" height="19" rx="3" fill="#1a2338"/><rect x="191" y="114" width="23" height="19" rx="3" fill="#4f8ef7"/></svg>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-num">02</span><span class="badge badge-done">Complete</span></div>
+            <h3 class="proj-name">Calculator App</h3>
+            <p class="proj-desc">A clean, fully-functional calculator with standard arithmetic, keyboard support, error handling, and a responsive layout.</p>
+            <ul class="proj-tech"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <div class="proj-actions">
+              <a href="https://malihasalamat.github.io/Scientific-Calculator-/" class="btn btn-blue btn-sm" target="_blank">Live Demo</a>
+              <a href="https://github.com/malihasalamat/Scientific-Calculator-" class="btn btn-outline btn-sm" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <!-- Project 3: Task Manager -->
+      <li class="project-card reveal reveal-delay-3">
+        <article>
+          <div class="proj-thumb">
+            <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="180" fill="#0f1525"/><rect x="10" y="10" width="300" height="160" rx="7" fill="#141c2e"/><rect x="10" y="10" width="300" height="32" rx="7" fill="#1a2338"/><rect x="20" y="18" width="78" height="15" rx="3" fill="#4f8ef7" opacity=".4"/><rect x="266" y="18" width="32" height="15" rx="3" fill="#34d399" opacity=".4"/><rect x="22" y="50" width="11" height="11" rx="2" fill="#34d399" opacity=".8"/><rect x="40" y="53" width="118" height="6" rx="2" fill="#1a2338"/><rect x="22" y="69" width="11" height="11" rx="2" fill="#34d399" opacity=".8"/><rect x="40" y="72" width="88" height="6" rx="2" fill="#1a2338"/><rect x="22" y="88" width="11" height="11" rx="2" fill="#1a2338"/><rect x="40" y="91" width="138" height="6" rx="2" fill="#1a2338"/><rect x="22" y="107" width="11" height="11" rx="2" fill="#1a2338"/><rect x="40" y="110" width="98" height="6" rx="2" fill="#1a2338"/><rect x="22" y="126" width="11" height="11" rx="2" fill="#1a2338"/><rect x="40" y="129" width="115" height="6" rx="2" fill="#1a2338"/></svg>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="proj-num">03</span><span class="badge badge-done">Complete</span></div>
+            <h3 class="proj-name">Task Manager</h3>
+            <p class="proj-desc">A productivity app for managing tasks with localStorage persistence, category filtering, and priority tagging across sessions.</p>
+            <ul class="proj-tech"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>LocalStorage</li></ul>
+            <div class="proj-actions">
+              <a href="https://malihasalamat.github.io/TASK-MANAGER/" class="btn btn-blue btn-sm" target="_blank">Live Demo</a>
+              <a href="https://malihasalamat.github.io/TASK-MANAGER/" class="btn btn-outline btn-sm" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATES ===================== -->
+<section id="certificates" class="section">
+  <div class="container">
+    <div class="sec-top reveal">
+      <div class="sec-tag">Achievements</div>
+      <h2 class="sec-title">Certificates</h2>
+      <p class="sec-desc">Credentials that reflect my commitment to continuous learning.</p>
+    </div>
+    <ul class="certs-grid">
+
+      <!-- Certificate 1: Modern AI -->
+      <li class="cert-card reveal reveal-delay-1">
+        <article>
+          <div class="cert-img-area">
+            <!--
+            ╔═══════════════════════════════════════════════╗
+            ║       CERTIFICATE IMAGE LAGANE KA TARIKA      ║
+            ║                                               ║
+            ║  1. Apna certificate (JPG ya PNG) is folder   ║
+            ║     mein rakho jahan index.html hai           ║
+            ║                                               ║
+            ║  2. Neeche src="ai-certificate.jpg" mein      ║
+            ║     apni file ka naam likho                   ║
+            ║                                               ║
+            ║  PDF nahi chalega — screenshot lo aur         ║
+            ║  JPG/PNG mein save karo                       ║
+            ╚═══════════════════════════════════════════════╝
+            -->
+            <img
+              src="./certiicate.jpg"
+              alt="Modern AI Certificate"
+              style="width:100%; height:100%; object-fit:cover; display:block;"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div style="display:none; width:100%; height:100%; min-height:180px; align-items:center; justify-content:center; flex-direction:column; gap:10px; background:#0f1525; color:#475569;">
+              <svg width="40" height="40" fill="none" stroke="#4f8ef7" stroke-width="1" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span style="font-size:0.70rem; letter-spacing:0.1em; text-transform:uppercase; font-family:sans-serif; color:#4f8ef7;">ai-certificate.jpg</span>
+              <span style="font-size:0.60rem; color:#475569; font-family:sans-serif;">Is folder mein rakho jahan index.html hai</span>
+            </div>
+          </div>
+          <div class="cert-info">
+            <div class="cert-issuer">Modern AI Program</div>
+            <h3 class="cert-title">Modern AI Certificate</h3>
+            <dl class="cert-meta">
+              <div class="cert-meta-item"><dt>Issued</dt><dd>2026</dd></div>
+              <div class="cert-meta-item"><dt>Status</dt><dd><span class="tag tag-green">Earned</span></dd></div>
+            </dl>
+          </div>
+        </article>
+      </li>
+
+      <!-- Certificate 2: Web-App (Pending) -->
+      <li class="cert-card reveal reveal-delay-2">
+        <article>
+          <div class="cert-img-area" style="cursor:default;">
+            <div style="width:100%; height:100%; min-height:180px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; background:#0f1525;">
+              <svg width="48" height="48" fill="none" stroke="#38bdf8" stroke-width="1" viewBox="0 0 24 24" opacity=".5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span style="font-size:0.70rem; letter-spacing:0.15em; text-transform:uppercase; font-family:sans-serif; color:#38bdf8; opacity:.6;">In Progress</span>
+            </div>
+          </div>
+          <div class="cert-info">
+            <div class="cert-issuer">Web &amp; App Development Program</div>
+            <h3 class="cert-title">Web-App Development Certificate</h3>
+            <dl class="cert-meta">
+              <div class="cert-meta-item"><dt>Expected</dt><dd>2025</dd></div>
+              <div class="cert-meta-item"><dt>Status</dt><dd><span class="tag tag-cyan">Pending</span></dd></div>
+            </dl>
+          </div>
+        </article>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section alt">
+  <div class="container">
+    <div class="sec-top reveal">
+      <div class="sec-tag">Get In Touch</div>
+      <h2 class="sec-title">Contact Me</h2>
+      <p class="sec-desc">Have a project or opportunity? I'd love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+
+      <div class="reveal reveal-delay-1">
+        <div class="form-section-title">Send a Message</div>
+        <form class="c-form" id="contact-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="cf-name">Name <span style="color:#4f8ef7">*</span></label>
+              <input type="text" id="cf-name" name="name" placeholder="Your full name" required/>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email <span style="color:#4f8ef7">*</span></label>
+              <input type="email" id="cf-email" name="email" placeholder="your@email.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-sub">Subject</label>
+            <input type="text" id="cf-sub" name="subject" placeholder="Project inquiry, collaboration…"/>
+          </div>
+          <div class="form-group">
+            <label for="cf-msg">Message <span style="color:#4f8ef7">*</span></label>
+            <textarea id="cf-msg" name="message" rows="5" placeholder="Tell me what's on your mind…" required></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="submit-btn">
+            Send Message
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-ok" id="form-ok">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-sidebar reveal reveal-delay-2">
+        <div class="c-block">
+          <div class="c-block-title">Email</div>
+          <!--  APNI EMAIL YAHAN LAGAO  -->
+          <a href="mailto:malihasalamat10@gmail.com" class="c-link">
+            <div class="c-link-icon"><svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div class="c-link-text"><strong>Email Me</strong><span>malihasalamat10@gmail.com</span></div>
+          </a>
+        </div>
+        <div class="c-block">
+          <div class="c-block-title">Social</div>
+          <!--  APNA LINKEDIN LINK YAHAN LAGAO  -->
+          <a href="https://linkedin.com/in/maliha-salamat" target="_blank" rel="noopener" class="c-link">
+            <div class="c-link-icon"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+            <div class="c-link-text"><strong>LinkedIn</strong><span>linkedin.com/in/maliha-salamat</span></div>
+          </a>
+          <!--  APNA GITHUB LINK YAHAN LAGAO  -->
+          <a href="https://github.com/MalihaSalamat" target="_blank" rel="noopener" class="c-link">
+            <div class="c-link-icon"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+            <div class="c-link-text"><strong>GitHub</strong><span>github.com/maliha-salamat</span></div>
+          </a>
+        </div>
+        <div class="c-block">
+          <div class="c-block-title">Location</div>
+          <address class="c-address">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Faisalabad, Punjab, Pakistan
+          </address>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="footer-main">
+    <div>
+      <div class="footer-logo">Maliha's <span>Portfolio</span></div>
+      <p class="footer-tag">Software Engineering Student<br>University of Agriculture Faisalabad</p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/maliha-salamat" class="social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/MalihaSalamat" class="social-btn" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="mailto:malihasalamat10@gmail.com" class="social-btn" aria-label="Email">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="foot-col-title">Navigation</div>
+      <nav class="foot-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div>
+      <div class="foot-col-title">Technologies</div>
+      <nav class="foot-nav">
+        <a href="#skills">HTML5 &amp; CSS3</a>
+        <a href="#skills">JavaScript</a>
+        <a href="#skills">Web Development</a>
+        <a href="#skills">App Development</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">&copy; <time datetime="2026">2026</time> <strong>Maliha Salamat</strong>. All rights reserved.</p>
+    <button class="btt" id="btt">
+      <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      Back to top
+    </button>
+  </div>
+</footer>
+
+<!-- ===================== JAVASCRIPT ===================== -->
+<script src="script.js"></script>
+
+</body>
+</html>
